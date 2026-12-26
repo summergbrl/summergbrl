@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/summergbrl/summergbrl/refs/heads/main/assets/profile.svg" alt="Summer — animated terminal profile card" width="100%" />
+  <img src="https://raw.githubusercontent.com/summergbrl/summergbrl/refs/heads/main/assets/profile-card.svg" alt="Summer — animated terminal profile card" width="100%" />
 </p>
 
 <p align="center">

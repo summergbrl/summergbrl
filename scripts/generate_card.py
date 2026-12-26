@@ -24,7 +24,7 @@ random.seed()
 
 LOGIN = os.environ.get("GITHUB_LOGIN", "summergbrl")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-OUT_PATH = os.environ.get("OUT_PATH", "assets/profile.svg")
+OUT_PATH = os.environ.get("OUT_PATH", "assets/profile-card.svg")
 
 # ---------------------------------------------------------------------------
 # Field list shown on the right, neofetch-style.
