@@ -555,7 +555,6 @@ def main():
 
     fields = list(PROFILE_FIELDS)
     fields.extend([
-        ("Repos", stats["repos"]),
         ("Languages", stats["top_languages"]),
         ("Contributions", stats["contributions"])
     ])

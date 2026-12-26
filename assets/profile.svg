@@ -1,4 +1,4 @@
-<svg width="914" height="652" viewBox="0 0 914 652" xmlns="http://www.w3.org/2000/svg">
+<svg width="914" height="630" viewBox="0 0 914 630" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style>
       .art { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12.3px; fill: #a3d856; white-space: pre; }
@@ -34,20 +34,20 @@
     </style>
     
       <clipPath id="promptClip0">
-        <rect x="79.0" y="580" width="333.0" height="20" class="promptClipRect0" />
+        <rect x="79.0" y="558" width="333.0" height="20" class="promptClipRect0" />
       </clipPath>
       <clipPath id="promptClip1">
-        <rect x="79.0" y="580" width="279.0" height="20" class="promptClipRect1" />
+        <rect x="79.0" y="558" width="279.0" height="20" class="promptClipRect1" />
       </clipPath>
       <clipPath id="promptClip2">
-        <rect x="79.0" y="580" width="261.0" height="20" class="promptClipRect2" />
+        <rect x="79.0" y="558" width="261.0" height="20" class="promptClipRect2" />
       </clipPath>
       <clipPath id="promptClip3">
-        <rect x="79.0" y="580" width="225.0" height="20" class="promptClipRect3" />
+        <rect x="79.0" y="558" width="225.0" height="20" class="promptClipRect3" />
       </clipPath>
   </defs>
   
-  <rect x="0" y="0" width="914" height="652" rx="10" fill="#0d211b" />
+  <rect x="0" y="0" width="914" height="630" rx="10" fill="#0d211b" />
   <path d="M0,10 a10,10 0 0 1 10,-10 h894 a10,10 0 0 1 10,10 v24 h-914 z"
         fill="#14342b" />
   <circle cx="24" cy="17" r="6" fill="#ff5f57" />
@@ -96,25 +96,24 @@
       <text x="416.0" y="354" class="fieldline typewriter" style="animation-delay:1.10s" xml:space="preserve"><tspan class="label">Testing:       </tspan><tspan class="value">playwright</tspan></text>
       <text x="416.0" y="376" class="fieldline typewriter" style="animation-delay:1.16s" xml:space="preserve"><tspan class="label">Tools:         </tspan><tspan class="value">git, vscode, claude code</tspan></text>
       <text x="416.0" y="398" class="fieldline typewriter" style="animation-delay:1.22s" xml:space="preserve"><tspan class="label">LinkedIn:      </tspan><tspan class="value">linkedin.com/in/summergabo</tspan></text>
-      <text x="416.0" y="420" class="fieldline typewriter" style="animation-delay:1.28s" xml:space="preserve"><tspan class="label">Repos:         </tspan><tspan class="value">16</tspan></text>
-      <text x="416.0" y="442" class="fieldline typewriter" style="animation-delay:1.34s" xml:space="preserve"><tspan class="label">Languages:     </tspan><tspan class="value">JavaScript, TypeScript, HTML, PHP</tspan></text>
-      <text x="416.0" y="464" class="fieldline typewriter" style="animation-delay:1.40s" xml:space="preserve"><tspan class="label">Contributions: </tspan><tspan class="value">2266</tspan></text>
+      <text x="416.0" y="420" class="fieldline typewriter" style="animation-delay:1.28s" xml:space="preserve"><tspan class="label">Languages:     </tspan><tspan class="value">JavaScript, TypeScript, HTML, PHP</tspan></text>
+      <text x="416.0" y="442" class="fieldline typewriter" style="animation-delay:1.34s" xml:space="preserve"><tspan class="label">Contributions: </tspan><tspan class="value">2266</tspan></text>
   
-      <rect x="416.0" y="500.0" width="20" height="20" rx="3" fill="#14342b" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.46s" />
-      <rect x="444.0" y="500.0" width="20" height="20" rx="3" fill="#1f4a3e" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.51s" />
-      <rect x="472.0" y="500.0" width="20" height="20" rx="3" fill="#1f5a27" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.56s" />
-      <rect x="500.0" y="500.0" width="20" height="20" rx="3" fill="#4cae4f" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.61s" />
-      <rect x="528.0" y="500.0" width="20" height="20" rx="3" fill="#7dc4a3" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.66s" />
-      <rect x="556.0" y="500.0" width="20" height="20" rx="3" fill="#a3d856" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.71s" />
-      <rect x="584.0" y="500.0" width="20" height="20" rx="3" fill="#2e9bef" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.76s" />
-      <rect x="612.0" y="500.0" width="20" height="20" rx="3" fill="#f4f9ec" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.81s" />
+      <rect x="416.0" y="478.0" width="20" height="20" rx="3" fill="#14342b" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.40s" />
+      <rect x="444.0" y="478.0" width="20" height="20" rx="3" fill="#1f4a3e" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.45s" />
+      <rect x="472.0" y="478.0" width="20" height="20" rx="3" fill="#1f5a27" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.50s" />
+      <rect x="500.0" y="478.0" width="20" height="20" rx="3" fill="#4cae4f" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.55s" />
+      <rect x="528.0" y="478.0" width="20" height="20" rx="3" fill="#7dc4a3" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.60s" />
+      <rect x="556.0" y="478.0" width="20" height="20" rx="3" fill="#a3d856" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.65s" />
+      <rect x="584.0" y="478.0" width="20" height="20" rx="3" fill="#2e9bef" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.70s" />
+      <rect x="612.0" y="478.0" width="20" height="20" rx="3" fill="#f4f9ec" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.75s" />
 
-  <text x="34" y="570" class="prompt" textLength="225.0" lengthAdjust="spacing">┌──(summergbrl@github-[~]</text>
-  <text x="34" y="594" class="prompt" textLength="27.0" lengthAdjust="spacing">└─$</text>
+  <text x="34" y="548" class="prompt" textLength="225.0" lengthAdjust="spacing">┌──(summergbrl@github-[~]</text>
+  <text x="34" y="572" class="prompt" textLength="27.0" lengthAdjust="spacing">└─$</text>
   
-      <text x="79.0" y="594" class="promptcmd pc0" clip-path="url(#promptClip0)" textLength="333.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">build it. secure it. keep it running.</text>
-      <text x="79.0" y="594" class="promptcmd pc1" clip-path="url(#promptClip1)" textLength="279.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">healthcare software, end to end</text>
-      <text x="79.0" y="594" class="promptcmd pc2" clip-path="url(#promptClip2)" textLength="261.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">from empty repo to production</text>
-      <text x="79.0" y="594" class="promptcmd pc3" clip-path="url(#promptClip3)" textLength="225.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">automate the boring parts</text>
-  <rect x="79.0" y="580.0" width="8" height="16" class="promptcursor" />
+      <text x="79.0" y="572" class="promptcmd pc0" clip-path="url(#promptClip0)" textLength="333.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">build it. secure it. keep it running.</text>
+      <text x="79.0" y="572" class="promptcmd pc1" clip-path="url(#promptClip1)" textLength="279.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">healthcare software, end to end</text>
+      <text x="79.0" y="572" class="promptcmd pc2" clip-path="url(#promptClip2)" textLength="261.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">from empty repo to production</text>
+      <text x="79.0" y="572" class="promptcmd pc3" clip-path="url(#promptClip3)" textLength="225.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">automate the boring parts</text>
+  <rect x="79.0" y="558.0" width="8" height="16" class="promptcursor" />
 </svg>
