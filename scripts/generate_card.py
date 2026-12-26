@@ -24,7 +24,7 @@ random.seed()
 
 LOGIN = os.environ.get("GITHUB_LOGIN", "summergbrl")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-OUT_PATH = os.environ.get("OUT_PATH", "assets/profile-card.svg")
+OUT_PATH = os.environ.get("OUT_PATH", "assets/card.svg")
 
 # ---------------------------------------------------------------------------
 # Field list shown on the right, neofetch-style.
@@ -33,16 +33,19 @@ PROFILE_FIELDS = [
     ("Role", "IT systems & infrastructure manager"),
     ("Company", "Neuron Health Systems"),
     ("Location", "New Jersey, USA"),
-    ("Focus", "healthcare platforms, cloud, automation"),
-    ("Frontend", "next.js, react, typescript, tailwind"),
-    ("Backend", "node.js, postgresql, prisma, php"),
-    ("Cloud", "aws, google cloud, docker"),
-    ("Scripting", "python, powershell"),
-    ("AI", "claude, gemini, vertex ai, agents"),
-    ("Monitoring", "sentry, cloudwatch"),
-    ("Testing", "playwright"),
-    ("Tools", "git, vscode, claude code"),
-    ("LinkedIn", "linkedin.com/in/summergabo"),
+    ("Frontend", "next.js 15, react 19, typescript"),
+    ("Mobile", "react native, expo"),
+    ("Backend", "node.js, postgresql, prisma, redis"),
+    ("Cloud", "aws rds, s3, ses, eventbridge"),
+    ("Infra", "cloudformation, docker, gcp"),
+    ("AI", "custom mcp server, claude, vertex ai"),
+    ("Auth", "oauth 2.0, mfa, aes-256 encryption"),
+    ("APIs", "stripe, twilio, whatsapp, google"),
+    ("Quality", "playwright, sentry, cloudwatch"),
+    ("Languages", "TypeScript, Python, SQL, PHP"),
+    ("Contributions", "3,100+ in 2026"),
+    ("Active days", "201 in 2026"),
+    ("Shipped", "290+ pages in under 4 months"),
 ]
 
 # ---- Kali color scheme -----------------------------------------------------
@@ -57,10 +60,10 @@ PALETTE = ["#14342b", "#1f4a3e", "#1f5a27", "#4cae4f", "#7dc4a3",
            "#a3d856", "#2e9bef", "#f4f9ec"]
 
 PROMPT_COMMANDS = [
-    "build it. secure it. keep it running.",
-    "healthcare software, end to end",
-    "from empty repo to production",
-    "automate the boring parts",
+    "fixing what i broke last night...",
+    "one more push before i sleep",
+    "real talk, still a lot to improve",
+    "better late than never",
 ]
 MONO_STACK = "'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace"
 PROMPT_TYPE_SPEED = 0.08
@@ -501,7 +504,7 @@ def build_svg(art_rows, fields):
 '''
 
 
-CAL_PATH = os.environ.get("CAL_PATH", "assets/contributions.svg")
+CAL_PATH = os.environ.get("CAL_PATH", "assets/activity.svg")
 CAL_LEVELS = ["#16302a", "#1f5a27", "#3d8f45", "#7cc45a", "#a3d856"]  # Neuron forest to lime
 
 
@@ -551,13 +554,7 @@ def main():
         print("no avatar found, using procedural Kali-dragon placeholder art")
         art_rows = ascii_rows_dragon()
 
-    stats = fetch_github_stats(LOGIN, TOKEN)
-
     fields = list(PROFILE_FIELDS)
-    fields.extend([
-        ("Languages", "TypeScript, JavaScript, SQL, PHP"),
-        ("Contributions", stats["contributions"])
-    ])
 
     svg = build_svg(art_rows, fields)
     os.makedirs(os.path.dirname(OUT_PATH) or ".", exist_ok=True)

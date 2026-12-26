@@ -1,0 +1,120 @@
+<svg width="889" height="652" viewBox="0 0 889 652" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .art { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12.3px; fill: #a3d856; white-space: pre; }
+      .header { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; fill: #a3d856; }
+      .rule { stroke: #a3d856; stroke-width: 1.2; opacity: 0.5; }
+      .fieldline { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13.5px; }
+      .label { fill: #f4f9ec; font-weight: 600; }
+      .value { fill: #7dc4a3; font-weight: 400; }
+      .prompt { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; font-weight: 600; fill: #a3d856; }
+      .titletext { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 12px; letter-spacing: 0.04em; fill: #8fb3a3; }
+      .promptcmd { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #7dc4a3; white-space: pre; }
+      .promptcursor { fill: #a3d856; }
+      @keyframes promptClip0 { 0.0% { width: 0.0px; animation-timing-function: steps(33, jump-end); } 12.878% { width: 297.0px; animation-timing-function: steps(1, jump-end); } 18.244% { width: 297.0px; animation-timing-function: steps(33, jump-end); } 25.488% { width: 0.0px; animation-timing-function: steps(1, jump-end); } 100% { width: 0.0px; animation-timing-function: steps(1, jump-end); } }
+      @keyframes promptClip1 { 0% { width: 0.0px; animation-timing-function: steps(1, jump-end); } 27.439% { width: 0.0px; animation-timing-function: steps(28, jump-end); } 38.366% { width: 252.0px; animation-timing-function: steps(1, jump-end); } 43.732% { width: 252.0px; animation-timing-function: steps(28, jump-end); } 49.878% { width: 0.0px; animation-timing-function: steps(1, jump-end); } 100% { width: 0.0px; animation-timing-function: steps(1, jump-end); } }
+      @keyframes promptClip2 { 0% { width: 0.0px; animation-timing-function: steps(1, jump-end); } 51.829% { width: 0.0px; animation-timing-function: steps(33, jump-end); } 64.707% { width: 297.0px; animation-timing-function: steps(1, jump-end); } 70.073% { width: 297.0px; animation-timing-function: steps(33, jump-end); } 77.317% { width: 0.0px; animation-timing-function: steps(1, jump-end); } 100% { width: 0.0px; animation-timing-function: steps(1, jump-end); } }
+      @keyframes promptClip3 { 0% { width: 0.0px; animation-timing-function: steps(1, jump-end); } 79.268% { width: 0.0px; animation-timing-function: steps(22, jump-end); } 87.854% { width: 198.0px; animation-timing-function: steps(1, jump-end); } 93.22% { width: 198.0px; animation-timing-function: steps(22, jump-end); } 98.049% { width: 0.0px; animation-timing-function: steps(1, jump-end); } 100% { width: 0.0px; animation-timing-function: steps(1, jump-end); } }
+      .promptClipRect0 { animation: promptClip0 20.500s infinite; }
+.promptClipRect1 { animation: promptClip1 20.500s infinite; }
+.promptClipRect2 { animation: promptClip2 20.500s infinite; }
+.promptClipRect3 { animation: promptClip3 20.500s infinite; }
+      @keyframes promptCursorMove { 0.0% { transform: translateX(0.0px); animation-timing-function: steps(33, jump-end); } 12.878% { transform: translateX(297.0px); animation-timing-function: steps(1, jump-end); } 18.244% { transform: translateX(297.0px); animation-timing-function: steps(33, jump-end); } 25.488% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } 100% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } 0% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } 27.439% { transform: translateX(0.0px); animation-timing-function: steps(28, jump-end); } 38.366% { transform: translateX(252.0px); animation-timing-function: steps(1, jump-end); } 43.732% { transform: translateX(252.0px); animation-timing-function: steps(28, jump-end); } 49.878% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } 100% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } 0% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } 51.829% { transform: translateX(0.0px); animation-timing-function: steps(33, jump-end); } 64.707% { transform: translateX(297.0px); animation-timing-function: steps(1, jump-end); } 70.073% { transform: translateX(297.0px); animation-timing-function: steps(33, jump-end); } 77.317% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } 100% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } 0% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } 79.268% { transform: translateX(0.0px); animation-timing-function: steps(22, jump-end); } 87.854% { transform: translateX(198.0px); animation-timing-function: steps(1, jump-end); } 93.22% { transform: translateX(198.0px); animation-timing-function: steps(22, jump-end); } 98.049% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } 100% { transform: translateX(0.0px); animation-timing-function: steps(1, jump-end); } }
+      .promptcursor { animation: promptCursorMove 20.500s infinite, blink 1s steps(1) infinite; }
+      .fadein { animation-name: reveal; animation-duration: 0.35s; animation-fill-mode: forwards; animation-timing-function: steps(1); }
+      .typewriter { animation-name: reveal; animation-duration: 0.4s; animation-fill-mode: forwards; animation-timing-function: steps(1); }
+      .swatch { animation-name: revealSwatch; animation-duration: 0.35s; animation-fill-mode: forwards; animation-timing-function: steps(1); }
+      @keyframes reveal { 0% { opacity: 0; } 1%, 100% { opacity: 1; } }
+      @keyframes revealSwatch { 0% { opacity: 0; } 1%, 100% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+        .promptcmd:not(.pc0), .promptcursor { display: none; }
+      }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+    
+      <clipPath id="promptClip0">
+        <rect x="79.0" y="580" width="297.0" height="20" class="promptClipRect0" />
+      </clipPath>
+      <clipPath id="promptClip1">
+        <rect x="79.0" y="580" width="252.0" height="20" class="promptClipRect1" />
+      </clipPath>
+      <clipPath id="promptClip2">
+        <rect x="79.0" y="580" width="297.0" height="20" class="promptClipRect2" />
+      </clipPath>
+      <clipPath id="promptClip3">
+        <rect x="79.0" y="580" width="198.0" height="20" class="promptClipRect3" />
+      </clipPath>
+  </defs>
+  
+  <rect x="0" y="0" width="889" height="652" rx="10" fill="#0d211b" />
+  <path d="M0,10 a10,10 0 0 1 10,-10 h869 a10,10 0 0 1 10,10 v24 h-889 z"
+        fill="#14342b" />
+  <circle cx="24" cy="17" r="6" fill="#ff5f57" />
+  <circle cx="46" cy="17" r="6" fill="#febc2e" />
+  <circle cx="68" cy="17" r="6" fill="#28c840" />
+  <text x="444" y="22" text-anchor="middle" class="titletext">summergbrl@github: ~</text>
+  <line x1="0" y1="34" x2="889" y2="34" stroke="#1f2740" stroke-width="1" />
+
+  
+      <text x="34" y="134.0" class="art fadein" style="animation-delay:0.0s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                        </text>
+      <text x="34" y="149.0" class="art fadein" style="animation-delay:0.045s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                        </text>
+      <text x="34" y="164.0" class="art fadein" style="animation-delay:0.09s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">           .:::::::    :+:::.           </text>
+      <text x="34" y="179.0" class="art fadein" style="animation-delay:0.135s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">         .+++#####+    +++++++.         </text>
+      <text x="34" y="194.0" class="art fadein" style="animation-delay:0.18s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        :++++:.....    ++++++++:        </text>
+      <text x="34" y="209.0" class="art fadein" style="animation-delay:0.225s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       :++++           ++++.++++:       </text>
+      <text x="34" y="224.0" class="art fadein" style="animation-delay:0.27s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">      :++++            ++++  ++++:      </text>
+      <text x="34" y="239.0" class="art fadein" style="animation-delay:0.315s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     :++++             ++++   ++++:     </text>
+      <text x="34" y="254.0" class="art fadein" style="animation-delay:0.36s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    +++++     .:.      ++++    +++++    </text>
+      <text x="34" y="269.0" class="art fadein" style="animation-delay:0.405s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">   :+++:     +++++:    ++++     :+++:   </text>
+      <text x="34" y="284.0" class="art fadein" style="animation-delay:0.45s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  .++++      +++++++:. ++++      ++++.  </text>
+      <text x="34" y="299.0" class="art fadein" style="animation-delay:0.495s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  .++++      ++++++++++++++      ++++.  </text>
+      <text x="34" y="314.0" class="art fadein" style="animation-delay:0.54s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">   :+++:     ++++ .:+++++++     :+++:   </text>
+      <text x="34" y="329.0" class="art fadein" style="animation-delay:0.585s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">    :++++    ++++    :+++++    ++++:    </text>
+      <text x="34" y="344.0" class="art fadein" style="animation-delay:0.63s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">     :++++   ++++      .:.    ++++:     </text>
+      <text x="34" y="359.0" class="art fadein" style="animation-delay:0.675s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">      :++++  ++++            ++++:      </text>
+      <text x="34" y="374.0" class="art fadein" style="animation-delay:0.72s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">       :++++.++++           ++++:       </text>
+      <text x="34" y="389.0" class="art fadein" style="animation-delay:0.765s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">        :++++++++    .....:++++:        </text>
+      <text x="34" y="404.0" class="art fadein" style="animation-delay:0.81s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">         .+++++++    +#####+++.         </text>
+      <text x="34" y="419.0" class="art fadein" style="animation-delay:0.855s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">           .:::::    :::::::.           </text>
+      <text x="34" y="434.0" class="art fadein" style="animation-delay:0.9s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                        </text>
+      <text x="34" y="449.0" class="art fadein" style="animation-delay:0.945s" textLength="336.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                        </text>
+
+  <text x="416.0" y="94" class="header" textLength="204.0" lengthAdjust="spacing">summergbrl@github</text>
+  <line x1="416.0" y1="104" x2="620.0" y2="104" class="rule" />
+  
+      <text x="416.0" y="134" class="fieldline typewriter" style="animation-delay:0.50s" xml:space="preserve"><tspan class="label">Role:          </tspan><tspan class="value">IT systems &amp; infrastructure manager</tspan></text>
+      <text x="416.0" y="156" class="fieldline typewriter" style="animation-delay:0.56s" xml:space="preserve"><tspan class="label">Company:       </tspan><tspan class="value">Neuron Health Systems</tspan></text>
+      <text x="416.0" y="178" class="fieldline typewriter" style="animation-delay:0.62s" xml:space="preserve"><tspan class="label">Location:      </tspan><tspan class="value">New Jersey, USA</tspan></text>
+      <text x="416.0" y="200" class="fieldline typewriter" style="animation-delay:0.68s" xml:space="preserve"><tspan class="label">Frontend:      </tspan><tspan class="value">next.js 15, react 19, typescript</tspan></text>
+      <text x="416.0" y="222" class="fieldline typewriter" style="animation-delay:0.74s" xml:space="preserve"><tspan class="label">Mobile:        </tspan><tspan class="value">react native, expo</tspan></text>
+      <text x="416.0" y="244" class="fieldline typewriter" style="animation-delay:0.80s" xml:space="preserve"><tspan class="label">Backend:       </tspan><tspan class="value">node.js, postgresql, prisma, redis</tspan></text>
+      <text x="416.0" y="266" class="fieldline typewriter" style="animation-delay:0.86s" xml:space="preserve"><tspan class="label">Cloud:         </tspan><tspan class="value">aws rds, s3, ses, eventbridge</tspan></text>
+      <text x="416.0" y="288" class="fieldline typewriter" style="animation-delay:0.92s" xml:space="preserve"><tspan class="label">Infra:         </tspan><tspan class="value">cloudformation, docker, gcp</tspan></text>
+      <text x="416.0" y="310" class="fieldline typewriter" style="animation-delay:0.98s" xml:space="preserve"><tspan class="label">AI:            </tspan><tspan class="value">custom mcp server, claude, vertex ai</tspan></text>
+      <text x="416.0" y="332" class="fieldline typewriter" style="animation-delay:1.04s" xml:space="preserve"><tspan class="label">Auth:          </tspan><tspan class="value">oauth 2.0, mfa, aes-256 encryption</tspan></text>
+      <text x="416.0" y="354" class="fieldline typewriter" style="animation-delay:1.10s" xml:space="preserve"><tspan class="label">APIs:          </tspan><tspan class="value">stripe, twilio, whatsapp, google</tspan></text>
+      <text x="416.0" y="376" class="fieldline typewriter" style="animation-delay:1.16s" xml:space="preserve"><tspan class="label">Quality:       </tspan><tspan class="value">playwright, sentry, cloudwatch</tspan></text>
+      <text x="416.0" y="398" class="fieldline typewriter" style="animation-delay:1.22s" xml:space="preserve"><tspan class="label">Languages:     </tspan><tspan class="value">TypeScript, Python, SQL, PHP</tspan></text>
+      <text x="416.0" y="420" class="fieldline typewriter" style="animation-delay:1.28s" xml:space="preserve"><tspan class="label">Contributions: </tspan><tspan class="value">3,100+ in 2026</tspan></text>
+      <text x="416.0" y="442" class="fieldline typewriter" style="animation-delay:1.34s" xml:space="preserve"><tspan class="label">Active days:   </tspan><tspan class="value">201 in 2026</tspan></text>
+      <text x="416.0" y="464" class="fieldline typewriter" style="animation-delay:1.40s" xml:space="preserve"><tspan class="label">Shipped:       </tspan><tspan class="value">290+ pages in under 4 months</tspan></text>
+  
+      <rect x="416.0" y="500.0" width="20" height="20" rx="3" fill="#14342b" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.46s" />
+      <rect x="444.0" y="500.0" width="20" height="20" rx="3" fill="#1f4a3e" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.51s" />
+      <rect x="472.0" y="500.0" width="20" height="20" rx="3" fill="#1f5a27" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.56s" />
+      <rect x="500.0" y="500.0" width="20" height="20" rx="3" fill="#4cae4f" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.61s" />
+      <rect x="528.0" y="500.0" width="20" height="20" rx="3" fill="#7dc4a3" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.66s" />
+      <rect x="556.0" y="500.0" width="20" height="20" rx="3" fill="#a3d856" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.71s" />
+      <rect x="584.0" y="500.0" width="20" height="20" rx="3" fill="#2e9bef" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.76s" />
+      <rect x="612.0" y="500.0" width="20" height="20" rx="3" fill="#f4f9ec" stroke="#2a3350" stroke-width="1" class="swatch" style="animation-delay:1.81s" />
+
+  <text x="34" y="570" class="prompt" textLength="225.0" lengthAdjust="spacing">┌──(summergbrl@github-[~]</text>
+  <text x="34" y="594" class="prompt" textLength="27.0" lengthAdjust="spacing">└─$</text>
+  
+      <text x="79.0" y="594" class="promptcmd pc0" clip-path="url(#promptClip0)" textLength="297.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">fixing what i broke last night...</text>
+      <text x="79.0" y="594" class="promptcmd pc1" clip-path="url(#promptClip1)" textLength="252.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">one more push before i sleep</text>
+      <text x="79.0" y="594" class="promptcmd pc2" clip-path="url(#promptClip2)" textLength="297.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">real talk, still a lot to improve</text>
+      <text x="79.0" y="594" class="promptcmd pc3" clip-path="url(#promptClip3)" textLength="198.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">better late than never</text>
+  <rect x="79.0" y="580.0" width="8" height="16" class="promptcursor" />
+</svg>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/summergbrl/summergbrl/refs/heads/main/assets/profile-card.svg" alt="Summer — animated terminal profile card" width="100%" />
+  <img src="https://raw.githubusercontent.com/summergbrl/summergbrl/refs/heads/main/assets/card.svg" alt="Summer — animated terminal profile card" width="100%" />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@ IT Systems & Infrastructure Manager at **Neuron Health Systems**. I run the infr
 software behind it: a full home-health platform, internal tools, automations, and a long tail of web
 products. Most days that means Next.js, PostgreSQL, AWS, and a lot of Claude Code.
 
-**Build it. Secure it. Keep it running.**
+Usually fixing what I broke last night.
 
 ```text
 shipping   ▸ healthcare platforms · admin dashboards · secure portals
@@ -71,13 +71,13 @@ Launch-film concept editor that pairs reference moments with live branding to go
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,prisma,postgres,mongodb,php,wordpress,python,powershell,aws,gcp,docker,sentry,git,github,vscode&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,prisma,postgres,redis,mongodb,php,wordpress,python,powershell,aws,gcp,docker,sentry,git,github,vscode&perline=10" alt="Tech stack" />
 </p>
 
 ## Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/summergbrl/summergbrl/refs/heads/main/assets/contributions.svg" alt="Contribution calendar" width="100%" />
+  <img src="https://raw.githubusercontent.com/summergbrl/summergbrl/refs/heads/main/assets/activity.svg" alt="Contribution calendar" width="100%" />
 </p>
 
 <p align="center">
