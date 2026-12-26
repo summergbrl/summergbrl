@@ -555,7 +555,7 @@ def main():
 
     fields = list(PROFILE_FIELDS)
     fields.extend([
-        ("Languages", stats["top_languages"]),
+        ("Languages", "TypeScript, JavaScript, SQL, PHP"),
         ("Contributions", stats["contributions"])
     ])
 
