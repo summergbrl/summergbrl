@@ -12,7 +12,9 @@
 
 IT Systems & Infrastructure Manager at **Neuron Health Systems**. I run the infrastructure and build the
 software behind it: a full home-health platform, internal tools, automations, and a long tail of web
-products. Most days that means Next.js, Postgres, AWS, and a lot of Claude Code.
+products. Most days that means Next.js, PostgreSQL, AWS, and a lot of Claude Code.
+
+**Build it. Secure it. Keep it running.**
 
 ```text
 shipping   ▸ healthcare platforms · admin dashboards · secure portals
@@ -25,22 +27,22 @@ growing    ▸ technical SEO · performance · cloud infrastructure
 ### Neuron Health Systems
 
 One platform for a home-health agency: public site, patient intake, and role-based portals for admins, caregivers, providers, patients and families. Scheduling, call logs, document tracking, compliance, activity audit, email, and an internal design system.<br>
-<sub>Next.js 15 · React 19 · TS · Prisma · Postgres · AWS (S3, Bedrock) &nbsp;·&nbsp; <code>private</code></sub>
+<sub>Next.js 15 · React 19 · TS · Prisma · Postgres · AWS (RDS, S3, Amplify) · Vertex AI · Sentry &nbsp;·&nbsp; <code>private</code></sub>
 
 ### SkillsGo
 
 Free career toolkit for Filipino job seekers: resume builder with PDF export, on-device AI writing help, career quiz, aggregated job board, and a nursing board-passer guide.<br>
-<sub>Next.js · Prisma · Upstash · Groq · Vercel &nbsp;·&nbsp; <code>private</code></sub>
+<sub>Next.js · Prisma &nbsp;·&nbsp; <code>private</code></sub>
 
 ### Deal Desk
 
 Turns property-developer broadcasts from messaging groups into structured, searchable project listings with AI extraction and file archiving.<br>
-<sub>Next.js · Prisma · Anthropic SDK · S3 · Fly.io &nbsp;·&nbsp; <code>private</code></sub>
+<sub>Next.js · Prisma · Claude API · S3 &nbsp;·&nbsp; <code>private</code></sub>
 
 ### eSIM Aggregator
 
 Compares eSIM plans across multiple providers, with a full admin CMS for pages, blog and ads, plus a mobile companion app.<br>
-<sub>Next.js · Supabase · Expo &nbsp;·&nbsp; <code>private</code></sub>
+<sub>Next.js · PostgreSQL · Expo &nbsp;·&nbsp; <code>private</code></sub>
 
 ### Prediction Market
 
@@ -69,7 +71,7 @@ Launch-film concept editor that pairs reference moments with live branding to go
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,prisma,postgres,supabase,mongodb,php,wordpress,python,powershell,aws,vercel,docker,git,github,vscode&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,prisma,postgres,mongodb,php,wordpress,python,powershell,aws,gcp,docker,sentry,git,github,vscode&perline=10" alt="Tech stack" />
 </p>
 
 ## Activity

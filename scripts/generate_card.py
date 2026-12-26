@@ -33,14 +33,15 @@ PROFILE_FIELDS = [
     ("Role", "IT systems & infrastructure manager"),
     ("Company", "Neuron Health Systems"),
     ("Location", "New Jersey, USA"),
-    ("Focus", "healthcare platforms, automation, SEO"),
+    ("Focus", "healthcare platforms, cloud, automation"),
     ("Frontend", "next.js, react, typescript, tailwind"),
-    ("Backend", "node, prisma, postgres, php"),
-    ("Cloud", "aws, vercel, supabase, fly.io"),
+    ("Backend", "node.js, postgresql, prisma, php"),
+    ("Cloud", "aws, google cloud, docker"),
     ("Scripting", "python, powershell"),
-    ("AI", "claude, bedrock, groq, agents"),
+    ("AI", "claude, gemini, vertex ai, agents"),
+    ("Monitoring", "sentry, cloudwatch"),
+    ("Testing", "playwright"),
     ("Tools", "git, vscode, claude code"),
-    ("GitHub", f"github.com/{LOGIN}"),
     ("LinkedIn", "linkedin.com/in/summergabo"),
 ]
 
@@ -56,10 +57,10 @@ PALETTE = ["#14342b", "#1f4a3e", "#1f5a27", "#4cae4f", "#7dc4a3",
            "#a3d856", "#2e9bef", "#f4f9ec"]
 
 PROMPT_COMMANDS = [
-    "it systems & infrastructure",
-    "full-stack builder",
-    "healthcare platform engineer",
-    "automation & ai tooling",
+    "build it. secure it. keep it running.",
+    "healthcare software, end to end",
+    "from empty repo to production",
+    "automate the boring parts",
 ]
 MONO_STACK = "'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace"
 PROMPT_TYPE_SPEED = 0.08
@@ -555,8 +556,6 @@ def main():
     fields = list(PROFILE_FIELDS)
     fields.extend([
         ("Repos", stats["repos"]),
-        ("Stars", stats["stars"]),
-        ("Followers", stats["followers"]),
         ("Languages", stats["top_languages"]),
         ("Contributions", stats["contributions"])
     ])
